@@ -20,7 +20,10 @@ connectDB();
 
 // Middleware
 app.use(cors({
-    origin: process.env.FRONTEND_URL || 'https://todo-app-azure-five-70.vercel.app/',
+    origin: [
+        "http://localhost:5173",
+        "https://todo-app-azure-five-70.vercel.app"
+    ],
     credentials: true,
 }));
 app.use(express.json());
