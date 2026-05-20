@@ -8,6 +8,7 @@ import connectDB from './config/db.js';
 import authRoutes from './routes/authRoutes.js';
 import taskRoutes from './routes/taskRoutes.js';
 import errorHandler from './middleware/errorHandler.js';
+
 // import './config/passport.js';
 
 dotenv.config();
@@ -19,7 +20,7 @@ connectDB();
 
 // Middleware
 app.use(cors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:5173',
+    origin: process.env.FRONTEND_URL || 'https://todo-app-azure-five-70.vercel.app/',
     credentials: true,
 }));
 app.use(express.json());
